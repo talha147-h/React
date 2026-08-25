@@ -1,0 +1,41 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+}
+
+.App{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.board-container{
+    text-align:center;
+}
+
+.board-row{
+    display:flex;
+}
+
+.square{
+    width:100px;
+    height:100px;
+    border:1px solid black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    box-sizing:border-box;
+}
+
+.square h5{
+    font-size:30px;
+    margin:0;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
